@@ -1,0 +1,10 @@
+This package repackages OpenAI's official Linux ChatGPT / Codex Desktop
+application (.deb) for Arch Linux.
+
+Use of the application is governed by OpenAI's terms:
+
+    https://openai.com/policies/terms-of-use/
+    https://openai.com/policies/service-terms/
+
+This repository is an unofficial personal packaging wrapper and is not
+affiliated with, authorized by, or endorsed by OpenAI.
