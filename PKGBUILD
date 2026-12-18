@@ -3,7 +3,7 @@
 # Tidak memakai debtap dan tidak build dari source.
 
 pkgname=codex-desktop-bin
-pkgver=26.1215.22330
+pkgver=26.1215.40051
 pkgrel=1
 pkgdesc='OpenAI Codex / ChatGPT Desktop for Linux (repack dari .deb resmi OpenAI)'
 arch=('x86_64')
@@ -61,11 +61,11 @@ backup=('etc/apparmor.d/chatgpt')
 options=('!strip' '!debug')
 noextract=("chatgpt_${pkgver}_amd64.deb")
 source=(
-  "chatgpt_${pkgver}_amd64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.22330_amd64.deb"
+  "chatgpt_${pkgver}_amd64.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.40051_amd64.deb"
   "LicenseRef-OpenAI-Terms"
 )
 sha256sums=(
-  '68c9d606cca4a5e961b46f9014e2675012b8fa13d73d15761d7184db125e149a'
+  '8b754c36beda7e79bc8deeee2a81e674c7d23062a350019966ba76fbac1a68f5'
   'ef8c2b36e6c28e95b97a5e416efcce88b45ee341074be1c8c9ebb7617515bf4c'
 )
 
